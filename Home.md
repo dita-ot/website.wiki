@@ -1,6 +1,6 @@
 # DITA Open Toolkit Website Wiki
 
-This wiki provides information for contributors to the _DITA Open Toolkit_ project website: [www.dita-ot.org][1].
+This wiki provides information for contributors to the _DITA Open Toolkit_ project website: [www.dita-ot.org][1]. It includes instructions on [[building site output]].
 
 For information on the tools that support the project website, see [dita-ot.org/colophon][2].
 

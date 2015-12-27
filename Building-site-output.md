@@ -1,7 +1,5 @@
 This page provides instructions for setting up a local staging environment and building a copy of the [project website][1] for testing. 
 
-For information on the tools that support the project website, see [dita-ot.org/colophon][2].
-
 ## Environment setup — clone repositories & build the toolkit
 
 1. Clone the DITA-OT and project website repositories:
@@ -25,15 +23,15 @@ For information on the tools that support the project website, see [dita-ot.org/
 
 ## Install prerequisite software — Jekyll & Gradle
 
-1. Install & run [Jekyll][3].
+1. Install & run [Jekyll][2].
 
 		sudo gem install jekyll
 		cd ~/dita\-ot\.github\.io
 		jekyll serve
 
-	This runs the production version of the site locally, so you can view your local clone of the project website at [http://127.0.0.1:4000/][4].
+	This runs the production version of the site locally, so you can view your local clone of the project website at [http://127.0.0.1:4000/][3].
 
-	At this stage, what you see there should be identical to the production version of the project website at [http://www.dita-ot.org][1]. 
+	At this stage, what you see there should be identical to the production version of the project website at [http://www.dita-ot.org][4]. 
 
 2. Install [Gradle][5].
 
@@ -69,9 +67,9 @@ You can now use the local staging environment to test your changes before commit
 When you're ready to share your progress, send us a [pull request][8].
 
 [1]:	http://www.dita-ot.org
-[2]:	http://www.dita-ot.org/colophon
-[3]:	http://jekyllrb.com
-[4]:	http://127.0.0.1:4000/
+[2]:	http://jekyllrb.com
+[3]:	http://127.0.0.1:4000/
+[4]:	http://www.dita-ot.org
 [5]:	http://gradle.org
 [6]:	http://brew.sh
 [7]:	http://127.0.0.1:4000/dev/

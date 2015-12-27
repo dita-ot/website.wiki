@@ -1,16 +1,18 @@
 # DITA Open Toolkit Website Wiki
 
-This wiki is intended for use by contributors to the _DITA Open Toolkit_ project website: [www.dita-ot.org][1].
+This wiki provides information for contributors to the _DITA Open Toolkit_ project website: [www.dita-ot.org][1].
 
-For instructions on building the DITA-OT docs, see the project [ReadMe file][3].
+For instructions on building the DITA Open Toolkit, see the project [ReadMe][2] file. For information on building the documentation, see the [`docs` ReadMe][3].
 
-See the GitHub [Issues][4] tracker for a list of proposed changes to the documentation.
+See the GitHub [Issues][4] tracker for a list of proposed changes to the project website. Issues for the DITA Open Toolkit and documentation are tracked separately:
 
-## Contributing
+* [dita-ot/issues][5]
+* [docs/issues][6]
 
-We welcome contributions to the DITA-OT documentation. Please review the [contribution guidelines][5] before creating issues or opening pull requests.
 
 [1]:	http://www.dita-ot.org
+[2]:	https://github.com/dita-ot/dita-ot/blob/develop/README.md
 [3]:	https://github.com/dita-ot/docs/blob/develop/README.md
-[4]:	https://github.com/dita-ot/docs/issues
-[5]:	https://github.com/dita-ot/docs/blob/develop/CONTRIBUTING.md
+[4]:	https://github.com/dita-ot/dita-ot.github.io/issues
+[5]:	https://github.com/dita-ot/dita-ot/issues
+[6]:	https://github.com/dita-ot/docs/issues

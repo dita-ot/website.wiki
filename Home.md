@@ -11,7 +11,7 @@ See the GitHub [Issues][4] tracker for a list of proposed changes to the project
 
 
 [1]:	http://www.dita-ot.org
-[2]:	https://github.com/dita-ot/dita-ot/blob/develop/README.md
+[2]:	https://github.com/dita-ot/dita-ot/blob/develop/README.markdown
 [3]:	https://github.com/dita-ot/docs/blob/develop/README.md
 [4]:	https://github.com/dita-ot/dita-ot.github.io/issues
 [5]:	https://github.com/dita-ot/dita-ot/issues

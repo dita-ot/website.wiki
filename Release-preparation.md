@@ -8,6 +8,6 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
     For 2-digit (non-maintenance) release tags, change: 
     {{site.version}} → {{site.release}}.
 4. Add link to previous maintenance release in `download.html`.
-5. Link to latest release in Documentation menu in `base.html`.
+5. Link to latest release in **Documentation** menu in `_includes/header.html`.
 
 [1]:    http://www.dita-ot.org

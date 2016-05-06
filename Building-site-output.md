@@ -37,7 +37,7 @@ This page provides instructions for setting up a local staging environment and b
 
 	At this stage, what you see there should be identical to the production version of the project website at [http://www.dita-ot.org][4]. 
 
-	**Note:** For more detailed instructions, see [Setting up your GitHub Pages site locally with Jekyll][5].
+	**Note:** For more details, see [Setting up your GitHub Pages site locally with Jekyll][5].
 
 2. Install [Gradle][6].
 

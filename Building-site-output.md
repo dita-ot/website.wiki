@@ -21,6 +21,10 @@ This page provides instructions for setting up a local staging environment and b
 
 		./gradlew
 
+5. Install the HTML plug-in for the DITA-OT project website: `org.dita-ot.html`
+
+		src/main/bin/dita -install https://github.com/dita-ot/org.dita-ot.html/archive/master.zip
+
 ## Install prerequisite software — Jekyll & Gradle
 
 1. Install & run [Jekyll][2].

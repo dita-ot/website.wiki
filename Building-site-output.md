@@ -45,6 +45,8 @@ This page provides instructions for setting up a local staging environment and b
 
 		brew install gradle
 
+	**Note:** You only need to install Gradle if you need to generate docs output for DITA-OT versions prior to 2.3. As of DITA-OT version 2.3, the `docs` submodule includes a Gradle wrapper, so you can substitute `./gradlew` for the `gradle` command that appears in the instructions below.
+
 ## Building site output
 
 1. Switch to the the `docsrc` submodule of the local `dita-ot` clone:

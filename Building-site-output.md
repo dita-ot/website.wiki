@@ -75,11 +75,25 @@ To automatically regenerate the site output whenever documentation source files 
 
 	gradle -b site.gradle -Doutput.dir=~/dita-ot.github.io/dev --continuous
 
+## Updating JavaScript
+
+If you need to change any of the JavaScript files in the site repository, you'll need to [download & install Node.js][9] and run the `npm` package manager for JavaScript to install the project dependencies:
+
+	npm install
+
+This will install various Node modules including [Gulp][10], the streaming build system. You can then run Gulp to minify the modified JavaScript code:
+
+	gulp
+
+Or run the `watch-js` task to monitor the JavaScript files in the project for changes, and compile the minified code whenever the source files change:
+
+	gulp watch-js
+
 ## Happy staging!
 
 You can now use the local staging environment to test your changes before committing your work.
 
-When you're ready to share your progress, send us a [pull request][9].
+When you're ready to share your progress, send us a [pull request][11].
 
 
 [1]: http://www.dita-ot.org
@@ -90,4 +104,6 @@ When you're ready to share your progress, send us a [pull request][9].
 [6]: http://gradle.org
 [7]: http://brew.sh
 [8]: http://127.0.0.1:4000/dev/
-[9]: https://help.github.com/articles/using-pull-requests/
+[9]: https://nodejs.org/en/download/
+[10]: http://gulpjs.com
+[11]: https://help.github.com/articles/using-pull-requests/

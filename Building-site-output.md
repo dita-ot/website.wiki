@@ -81,7 +81,14 @@ If you need to change any of the JavaScript files in the site repository, you'll
 
 	npm install
 
-This will install various Node modules including [Gulp][10], the streaming build system. You can then run Gulp to minify the modified JavaScript code:
+This will install various Node modules including [Gulp][10], the streaming build system. 
+
+To run Gulp separately, you may need to install it per <http://gulpjs.com>:
+
+    npm install gulp-cli -g
+    npm install gulp -D
+
+You can then run Gulp to minify the modified JavaScript code:
 
 	gulp
 

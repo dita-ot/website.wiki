@@ -98,11 +98,13 @@ To run Gulp separately, you may need to install it per <http://gulpjs.com>:
     npm install gulp-cli -g
     npm install gulp -D
 
+To make changes to the JavaScript code, add or edit source files in the `_js` folder. 
+
 You can then run Gulp to minify the modified JavaScript code:
 
 	gulp
 
-Or run the `watch-js` task to monitor the JavaScript files in the project for changes, and compile the minified code whenever the source files change:
+Or run the `watch-js` task to monitor the JavaScript source files in the `_js` folder for changes, and compile the minified code to the `js` folder whenever the source files change:
 
 	gulp watch-js
 

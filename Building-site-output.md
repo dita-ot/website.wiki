@@ -1,4 +1,4 @@
-This page provides instructions for setting up a local staging environment and building a copy of the [project website][1] for testing. 
+This page provides instructions for setting up a local staging environment and building a copy of the [project website][1] for testing.
 
 <!-- MarkdownTOC autolink="true" bracket="round" depth="3" -->
 
@@ -12,64 +12,64 @@ This page provides instructions for setting up a local staging environment and b
 
 ## Environment setup — clone repositories & build the toolkit
 
-1. Clone the DITA-OT and project website repositories:
+1.  Clone the DITA-OT and project website repositories:
 
-		git clone https://github.com/dita-ot/dita-ot.git
-		git clone https://github.com/dita-ot/dita-ot.github.io.git
+        git clone https://github.com/dita-ot/dita-ot.git
+        git clone https://github.com/dita-ot/dita-ot.github.io.git
 
-	**NOTE:** The examples below assume the the DITA-OT and project website repositories have been cloned to a common parent directory, such as your home folder. If you clone the repositories to a different location, substitute that path for the tilde symbol `~` in the samples below.
+    **NOTE:** The examples below assume the the DITA-OT and project website repositories have been cloned to a common parent directory, such as your home folder. If you clone the repositories to a different location, substitute that path for the tilde symbol `~` in the samples below.
 
-2. Move to the DITA-OT directory:
+2.  Move to the DITA-OT directory:
 
-		cd dita-ot
+        cd dita-ot
 
-3. Fetch the submodules:
+3.  Fetch the submodules:
 
-		git submodule update --init --recursive
+        git submodule update --init --recursive
 
-4. In the root directory, run the Gradle wrapper to compile the Java code and install plugins:
+4.  In the root directory, run the Gradle wrapper to compile the Java code and install plugins:
 
-		./gradlew
+        ./gradlew
 
-5. Install the HTML plug-in for the DITA-OT project website: `org.dita-ot.html`
+5.  Install the HTML plug-in for the DITA-OT project website: `org.dita-ot.html`
 
-		src/main/bin/dita -install https://github.com/dita-ot/org.dita-ot.html/archive/master.zip
+        src/main/bin/dita -install https://github.com/dita-ot/org.dita-ot.html/archive/master.zip
 
 ## Install prerequisite software — Jekyll & Gradle
 
-1. Install & run [Jekyll][2].
+1.  Install & run [Jekyll][2].
 
-		sudo gem install jekyll
-		cd ~/dita\-ot\.github\.io
-		jekyll serve
+        sudo gem install jekyll
+        cd ~/dita\-ot\.github\.io
+        jekyll serve
 
-	This runs the production version of the site locally, so you can view your local clone of the project website at [http://127.0.0.1:4000/][3].
+    This runs the production version of the site locally, so you can view your local clone of the project website at [http://127.0.0.1:4000/][3].
 
-	At this stage, what you see there should be identical to the production version of the project website at [http://www.dita-ot.org][4]. 
+    At this stage, what you see there should be identical to the production version of the project website at [http://www.dita-ot.org][4].
 
-	**Note:** For more details, see [Setting up your GitHub Pages site locally with Jekyll][5].
+    **Note:** For more details, see [Setting up your GitHub Pages site locally with Jekyll][5].
 
-2. Install [Gradle][6].
+2.  Install [Gradle][6].
 
-	On Mac OS X, if you have [Homebrew][7] installed, run:
+    On Mac OS X, if you have [Homebrew][7] installed, run:
 
-		brew install gradle
+        brew install gradle
 
-	**Note:** You only need to install Gradle if you need to generate docs output for DITA-OT versions prior to 2.3. As of DITA-OT version 2.3, the `docs` submodule includes a Gradle wrapper, so you can substitute `./gradlew` for the `gradle` command that appears in the instructions below.
+    **Note:** You only need to install Gradle if you need to generate docs output for DITA-OT versions prior to 2.3. As of DITA-OT version 2.3, the `docs` submodule includes a Gradle wrapper, so you can substitute `./gradlew` for the `gradle` command that appears in the instructions below.
 
 ## Building site output
 
-1. Switch to the `docsrc` submodule of the local `dita-ot` clone:
+1.  Switch to the `docsrc` submodule of the local `dita-ot` clone:
 
-		cd ~/dita-ot/src/main/docsrc
+        cd ~/dita-ot/src/main/docsrc
 
-2. Check out the `develop` branch of the `docs` repository to update the `docsrc` submodule pointer to the latest development state _(or to another branch if you need to generate output for that)_: 
+2.  Check out the `develop` branch of the `docs` repository to update the `docsrc` submodule pointer to the latest development state _(or to another branch if you need to generate output for that)_:
 
-		git checkout develop 
+        git checkout develop
 
-3. Run the `site.gradle` build to build the content for the project website:
+3.  Run the `site.gradle` build to build the content for the project website:
 
-		gradle -b site.gradle
+        gradle -b site.gradle
 
 The output will be generated by default in `src/main/docsrc/build/site`.
 
@@ -77,43 +77,42 @@ _(This appears as unstyled HTML when viewed in place.)_
 
 To redirect the output to the `dev` development folder that Jekyll serves, pass the `output.dir` parameter to the build script as follows:
 
-	gradle -b site.gradle -Doutput.dir=~/dita-ot.github.io/dev
+    gradle -b site.gradle -Doutput.dir=~/dita-ot.github.io/dev
 
 After the build completes, you should find the results in the **Documentation \> Development** section of the local staging environment [http://127.0.0.1:4000/dev/][8].
 
 To automatically regenerate the site output whenever documentation source files change, add the `--continuous` build option:
 
-	gradle -b site.gradle -Doutput.dir=~/dita-ot.github.io/dev --continuous
+    gradle -b site.gradle -Doutput.dir=~/dita-ot.github.io/dev --continuous
 
 ## Updating JavaScript
 
 If you need to change any of the JavaScript files in the site repository, you'll need to [download & install Node.js][9] and run the `npm` package manager for JavaScript to install the project dependencies:
 
-	npm install
+    npm install
 
-This will install various Node modules including [Gulp][10], the streaming build system. 
+This will install various Node modules including [Gulp][10], the streaming build system.
 
 To run Gulp separately, you may need to install it per <http://gulpjs.com>:
 
     npm install gulp-cli -g
     npm install gulp -D
 
-To make changes to the JavaScript code, add or edit source files in the `_js` folder. 
+To make changes to the JavaScript code, add or edit source files in the `_js` folder.
 
 You can then run Gulp to minify the modified JavaScript code:
 
-	gulp
+    gulp
 
 Or run the `watch-js` task to monitor the JavaScript source files in the `_js` folder for changes, and compile the minified code to the `js` folder whenever the source files change:
 
-	gulp watch-js
+    gulp watch-js
 
 ## Happy staging!
 
 You can now use the local staging environment to test your changes before committing your work.
 
 When you're ready to share your progress, send us a [pull request][11].
-
 
 [1]: http://www.dita-ot.org
 [2]: http://jekyllrb.com

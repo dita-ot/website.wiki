@@ -123,4 +123,4 @@ When you're ready to share your progress, send us a [pull request][10].
 [7]: http://127.0.0.1:4000/dev/
 [8]: https://nodejs.org/en/download/
 [9]: https://gulpjs.com
-[10]: https://help.github.com/articles/using-pull-requests/
+[10]: https://help.github.com/articles/about-pull-requests/

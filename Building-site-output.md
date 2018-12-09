@@ -45,13 +45,13 @@ This page provides instructions for setting up a local staging environment and b
 
     This runs the production version of the site locally, so you can view your local clone of the project website at [http://127.0.0.1:4000/][3].
 
-    At this stage, what you see there should be identical to the production version of the project website at [http://www.dita-ot.org][4].
+    At this stage, what you see there should be identical to the production version of the project website at [www.dita-ot.org][1].
 
-    **Note:** For more details, see [Setting up your GitHub Pages site locally with Jekyll][5].
+    **Note:** For more details, see [Setting up your GitHub Pages site locally with Jekyll][4].
 
-2.  Install [Gradle][6].
+2.  Install [Gradle][5].
 
-    On Mac OS X, if you have [Homebrew][7] installed, run:
+    On Mac OS X, if you have [Homebrew][6] installed, run:
 
         brew install gradle
 
@@ -79,7 +79,7 @@ To redirect the output to the `dev` development folder that Jekyll serves, pass 
 
     gradle -b site.gradle -Doutput.dir=~/dita-ot.github.io/dev
 
-After the build completes, you should find the results in the **Documentation \> Development** section of the local staging environment [http://127.0.0.1:4000/dev/][8].
+After the build completes, you should find the results in the **Documentation \> Development** section of the local staging environment [http://127.0.0.1:4000/dev/][7].
 
 To automatically regenerate the site output whenever documentation source files change, add the `--continuous` build option:
 
@@ -87,13 +87,13 @@ To automatically regenerate the site output whenever documentation source files 
 
 ## Updating JavaScript
 
-If you need to change any of the JavaScript files in the site repository, you'll need to [download & install Node.js][9] and run the `npm` package manager for JavaScript to install the project dependencies:
+If you need to change any of the JavaScript files in the site repository, you'll need to [download & install Node.js][8] and run the `npm` package manager for JavaScript to install the project dependencies:
 
     npm install
 
-This will install various Node modules including [Gulp][10], the streaming build system.
+This will install various Node modules including [Gulp][9], the streaming build system.
 
-To run Gulp separately, you may need to install it per <http://gulpjs.com>:
+To run Gulp separately, you may need to install it per <https://gulpjs.com>:
 
     npm install gulp-cli -g
     npm install gulp -D
@@ -112,16 +112,15 @@ Or run the `watch-js` task to monitor the JavaScript source files in the `_js` f
 
 You can now use the local staging environment to test your changes before committing your work.
 
-When you're ready to share your progress, send us a [pull request][11].
+When you're ready to share your progress, send us a [pull request][10].
 
-[1]: http://www.dita-ot.org
-[2]: http://jekyllrb.com
+[1]: https://www.dita-ot.org
+[2]: https://jekyllrb.com
 [3]: http://127.0.0.1:4000/
-[4]: http://www.dita-ot.org
-[5]: https://help.github.com/articles/setting-up-your-github-pages-site-locally-with-jekyll/
-[6]: http://gradle.org
-[7]: http://brew.sh
-[8]: http://127.0.0.1:4000/dev/
-[9]: https://nodejs.org/en/download/
-[10]: http://gulpjs.com
-[11]: https://help.github.com/articles/using-pull-requests/
+[4]: https://help.github.com/articles/setting-up-your-github-pages-site-locally-with-jekyll/
+[5]: https://gradle.org
+[6]: https://brew.sh
+[7]: http://127.0.0.1:4000/dev/
+[8]: https://nodejs.org/en/download/
+[9]: https://gulpjs.com
+[10]: https://help.github.com/articles/using-pull-requests/

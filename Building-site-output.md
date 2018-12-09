@@ -1,16 +1,17 @@
 This page provides instructions for setting up a local staging environment and building a copy of the [project website][1] for testing.
 
-<!-- MarkdownTOC autolink="true" bracket="round" depth="3" -->
+<!-- MarkdownTOC autolink="true" bracket="round" levels="2" -->
 
-- [Environment setup — clone repositories & build the toolkit](#environment-setup-%E2%80%94-clone-repositories--build-the-toolkit)
-- [Install prerequisite software — Jekyll & Gradle](#install-prerequisite-software-%E2%80%94-jekyll--gradle)
+- [Environment setup](#environment-setup)
+- [Install prerequisite software](#install-prerequisite-software)
 - [Building site output](#building-site-output)
 - [Updating JavaScript](#updating-javascript)
 - [Happy staging!](#happy-staging)
 
 <!-- /MarkdownTOC -->
 
-## Environment setup — clone repositories & build the toolkit
+
+## Environment setup
 
 1.  Clone the DITA-OT and project website repositories:
 
@@ -35,7 +36,7 @@ This page provides instructions for setting up a local staging environment and b
 
         src/main/bin/dita --install https://github.com/dita-ot/org.dita-ot.html/archive/master.zip
 
-## Install prerequisite software — Jekyll & Gradle
+## Install prerequisite software
 
 1.  Install & run [Jekyll][2].
 

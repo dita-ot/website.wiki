@@ -59,11 +59,11 @@ This page provides instructions for setting up a local staging environment and b
 
 ## Building site output
 
-1. Switch to the the `docsrc` submodule of the local `dita-ot` clone:
+1. Switch to the `docsrc` submodule of the local `dita-ot` clone:
 
 		cd ~/dita-ot/src/main/docsrc
 
-2. Check out the `develop` branch of `docs` repository to update the `docsrc` submodule pointer to the latest development state _(or to another branch if you need to generate output for that)_: 
+2. Check out the `develop` branch of the `docs` repository to update the `docsrc` submodule pointer to the latest development state _(or to another branch if you need to generate output for that)_: 
 
 		git checkout develop 
 

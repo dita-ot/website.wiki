@@ -4,7 +4,7 @@ After the release is finalized in the core repository:
 
 1. Manually run the [GitHub Action][2] to update the HTML documents in the release subdirectory.
 
-    ![](images/dita-ot-docs-run-website-release-workflow)
+    ![](images/dita-ot-docs-run-website-release-workflow.png)
 
 2. Increment version numbers in configuration file `_config.yml`
    - {{site.release}} → 3.7

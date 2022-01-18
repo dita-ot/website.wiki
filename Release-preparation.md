@@ -17,9 +17,7 @@ After the release is finalized in the core repository:
    - {{site.version}} → 3.7.x  
      For 2-digit _(non-maintenance)_ releases, set {{site.version}} = {{site.release}}.
 
-4. Verify download links in `download.html` against GitHub tag/release URLs.
-
-   _(Check asset links at https://github.com/dita-ot/dita-ot/releases.)_
+4. Update release date in `download.html` _(hero unit at the top of the page)_.
 
 5. Add link to previous maintenance release in `download.html`.
 

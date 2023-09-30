@@ -31,5 +31,8 @@ After the release is finalized in the core repository:
 
 8. Merge the pull request to publish the changes to the project website. 
 
+9. For each minor version, bump list of DITA-OT versions in registry version selector  
+   (See https://github.com/dita-ot/website/pull/768 for sample changes.)
+
 [1]: https://www.dita-ot.org
 [2]: https://github.com/dita-ot/docs/actions/workflows/release.yml
